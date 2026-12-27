@@ -15,6 +15,7 @@ import CampaignDetailPage from '@/pages/Campaigns/CampaignDetailPage';
 import { SettingsPage } from '@/pages/Settings/SettingsPage';
 import { NotFoundPage } from '@/pages/NotFound/NotFoundPage';
 import DeliveryPage from '@/pages/Delivery/DeliveryPage';
+import VideosPage from '@/pages/Videos/VideosPage';
 
 export const router = createBrowserRouter([
   // Public landing / marketing page
@@ -54,6 +55,14 @@ export const router = createBrowserRouter([
         element: (
           <ErrorBoundary>
             <NewCampaignPage />
+          </ErrorBoundary>
+        ),
+      },
+      {
+        path: PATHS.VIDEOS,
+        element: (
+          <ErrorBoundary>
+            <VideosPage />
           </ErrorBoundary>
         ),
       },

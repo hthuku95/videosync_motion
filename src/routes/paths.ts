@@ -7,6 +7,7 @@ export const PATHS = {
   OAUTH_CALLBACK: '/auth/callback',
 
   DASHBOARD: '/dashboard',
+  VIDEOS: '/videos',
   CAMPAIGNS_NEW: '/campaigns/new',
   CAMPAIGN_DETAIL: '/campaigns/:id',
   SETTINGS: '/settings',

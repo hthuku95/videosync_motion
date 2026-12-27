@@ -13,6 +13,7 @@ import {
 import {
   Dashboard as DashboardIcon,
   AddCircleOutline as NewCampaignIcon,
+  VideoLibrary as VideosIcon,
   Settings as SettingsIcon,
   ChevronLeft as CollapseIcon,
   ChevronRight as ExpandIcon,
@@ -37,6 +38,7 @@ interface NavItem {
 
 const NAV_ITEMS: NavItem[] = [
   { label: 'My Campaigns', icon: <DashboardIcon />, path: PATHS.DASHBOARD },
+  { label: 'My Videos', icon: <VideosIcon />, path: PATHS.VIDEOS },
   { label: 'New Campaign', icon: <NewCampaignIcon />, path: PATHS.CAMPAIGNS_NEW },
 ];
 
